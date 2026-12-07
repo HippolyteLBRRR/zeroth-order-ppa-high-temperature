@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Convergence of zeroth-order proximal point algorithms in the high-temperature regime"
+license: MIT
+authors:
+  - family-names: Naldi
+    given-names: Emanuele
+  - family-names: Labarrière
+    given-names: Hippolyte
+  - family-names: Molinari
+    given-names: Cesare
+  - family-names: Villa
+    given-names: Silvia
+preferred-citation:
+  type: article
+  title: "Convergence of zeroth-order proximal point algorithms in the high-temperature regime"
+  authors:
+    - family-names: Naldi
+      given-names: Emanuele
+    - family-names: Labarrière
+      given-names: Hippolyte
+    - family-names: Molinari
+      given-names: Cesare
+    - family-names: Villa
+      given-names: Silvia
+  year: 2026
+  doi: 10.48550/arXiv.2605.11929
+  url: "https://arxiv.org/abs/2605.11929"
+  repository: arXiv
+  identifiers:
+    - type: other
+      value: "arXiv:2605.11929"
